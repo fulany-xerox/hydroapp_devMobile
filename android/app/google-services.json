@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "511257073298",
+    "project_id": "hydroapp-7725c",
+    "storage_bucket": "hydroapp-7725c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511257073298:android:3b10804749be872f14384b",
+        "android_client_info": {
+          "package_name": "com.example.hydroapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "511257073298-82mtc1mkabgpm9ss6j9274d4uajf3b9k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKLT3DSiD8dgHKkP32_ZWhql1XVSL6fBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "511257073298-82mtc1mkabgpm9ss6j9274d4uajf3b9k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
